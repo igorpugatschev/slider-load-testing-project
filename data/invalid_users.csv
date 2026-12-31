@@ -1,0 +1,11 @@
+email,password
+nonexistent@example.com,validPassword123
+user1@example.com,wrongPassword!
+,user1password
+user2@example.com,
+,
+user@,
+user,
+toolongemailtoolongemailtoolongemailtoolongemailtoolongemailtoolongemailtoolongemailtoolongemailtoolongemailtoolongemailtoolongemail@example.com,pass
+admin';-- ,password123
+"'><script>alert(1)</script>,password123
